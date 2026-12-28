@@ -137,6 +137,11 @@ Areas of research and hands-on experimentation include:
 The goal is to apply proven IAM principles to systems in which identities
 are no longer limited to human users and traditional workloads.
 
+### DeepLearning.AI Certifications
+
+- [Agentic AI](https://www.deeplearning.ai/certificates/03482cf4-c13c-42ef-b0d3-5a04923707cb?usp=sharing)
+- [AI Prompting for Everyone](https://www.deeplearning.ai/certificates/81eaa3a1-e709-4f1c-b70a-7a9b5a5b626b?usp=sharing)
+
 ---
 
 ## 🔬 Current Focus
